@@ -45,5 +45,11 @@ docs/
 # translation temp files
 po/*~
 
+# Temporary excel files
+~$*.xlsx*
+
 # RStudio Connect folder
 rsconnect/
+
+# Ignore DS store
+.DS_Store
