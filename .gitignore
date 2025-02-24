@@ -53,3 +53,7 @@ rsconnect/
 
 # Ignore DS store
 .DS_Store
+
+# Ignore stargazer stuff
+/stargazer
+/stargazer_5.2.3.tar.gz
