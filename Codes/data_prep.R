@@ -48,8 +48,9 @@ macrodata <- read_csv("./Data/macrodata.csv") %>%
       dev4_neg = ~pmax(4 - ., 0)
     ), .names = "{.col}_{.fn}"),
     unemp_rate_lag1 = lag(unemp_rate, 1),
-    pi_above4 = ifelse(cpi_lag1 > 4, 1, 0),
-    pi_above3 = ifelse(cpi_lag1 > 3, 1, 0),
+    cpi_above4 = ifelse(cpi_lag1 > 4, 1, 0),
+    cpi_below0 = ifelse(cpi_lag1 < 0, 1, 0),
+    delta_cpi_lag1 = c(NA, diff(cpi_lag1)),
     Day = as.Date(Day)
   ) %>%
   filter(Day >= "2019-01-01")
@@ -60,6 +61,7 @@ macrodata <- macrodata %>%
   select(Day, everything()) %>% 
   relocate(cpi, .before = cpi_lag1)
 
+save(macrodata, file = "./Data/macrodata.RData")
 
 ##### Survey Data #####
 # Individual data
@@ -142,7 +144,7 @@ data <- left_join(
   macrodata_d %>% 
     select(
       -c(cpi_avg, cpi_avg_lag1, cpi_core, cpi_core_lag1,cpi,
-         cpi_lag1, hicp_de, hicp_de_lag1, hicp_ea, hicp_ea_lag1, unemp_rate)
+        hicp_de, hicp_de_lag1, hicp_ea, hicp_ea_lag1, unemp_rate)
     ), by = "Day") %>% 
   arrange(Day) %>% 
   mutate(day_of_week = weekdays(Day))
