@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below."
+title: "Asymmetric Inflation Target Credibility: replication package"
+authors:
+  - family-names: Coleman
+    given-names: Winnie
+  - family-names: Nautz
+    given-names: Dieter
+license: MIT
+repository-code: "https://github.com/winniethefred/asymmetric_itc"
+preferred-citation:
+  type: article
+  title: "Asymmetric Inflation Target Credibility"
+  authors:
+    - family-names: Coleman
+      given-names: Winnie
+    - family-names: Nautz
+      given-names: Dieter
+  journal: "Journal of International Money and Finance"
+  volume: 157
+  start: 103382
+  year: 2025
+  doi: "10.1016/j.jimonfin.2025.103382"
