@@ -6,7 +6,7 @@ authors:
     given-names: Winnie
   - family-names: Nautz
     given-names: Dieter
-license: MIT
+license: CC-BY-4.0
 repository-code: "https://github.com/winniethefred/asymmetric_itc"
 preferred-citation:
   type: article
