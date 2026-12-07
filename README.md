@@ -39,8 +39,7 @@ asymmetric_itc/
 ├── figures/                TikZ figures (generated)
 ├── renv.lock, renv/        package versions (renv)
 ├── CITATION.cff
-├── LICENSE                 MIT licence (code)
-└── LICENSE-DATA.md         CC BY 4.0 (data)
+└── LICENSE                 CC BY 4.0
 ```
 
 ## Where each result comes from
@@ -81,10 +80,12 @@ direct identifiers, and only the variables used in the analysis.
 
 ## Licence
 
-- Code: [MIT](LICENSE)
-- Data in `data/`: [CC BY 4.0](LICENSE-DATA.md), except third-party data,
-  which remain subject to the terms of their original providers (see
-  `data/README.md`).
+The code and data are licensed under the [Creative Commons Attribution 4.0
+International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+You are free to share and adapt them provided appropriate credit is given by
+citing the paper below. Third-party data (EC consumer survey, Destatis,
+Eurostat) remain subject to the terms of their original providers, see
+[`data/README.md`](data/README.md).
 
 ## Citation
 
